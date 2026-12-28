@@ -63,8 +63,8 @@
   },
   {
    "file": "bundle/adhkar.json",
-   "bytes": 222524,
-   "sha256": "e49671d3cfc4d1150b9cfb050eb81a47a57fe1c058959254d11535acbb4fcc07",
+   "bytes": 222523,
+   "sha256": "88cc7563ef32bdea4e862ddbf6a462a250f81c94297a0ad27e4e0ea5f13d1c1e",
    "delivery": "bundle",
    "items": 88,
    "categories": 6,
@@ -80,7 +80,8 @@
     "tr",
     "ur"
    ],
-   "feature_id": "F08"
+   "feature_id": "F08",
+   "content_version": "2.0.1+c20261125"
   },
   {
    "file": "bundle/asmaa.json",
@@ -247,15 +248,16 @@
   },
   {
    "file": "bundle/hisn_tr/id.json",
-   "bytes": 71694,
-   "sha256": "b7383e02e70a5e246e9be33e1bcd8490e13442540b505a2d8c0b691cbcaef0b0",
+   "bytes": 70586,
+   "sha256": "7c47b08e3da35d870d393839d343495a8ccd8aacb61bdbb30e25b3463d3e679e",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
    "languages": [
     "id"
    ],
-   "feature_id": "F09"
+   "feature_id": "F09",
+   "content_version": "2.0.2+c20261125"
   },
   {
    "file": "bundle/hisn_tr/ms.json",
@@ -377,143 +379,149 @@
   },
   {
    "file": "bundle/quran/timing/afasy.json",
-   "bytes": 103071,
-   "sha256": "9646f263690dcc92222b28166afa20e001e7c2721514e0904edeec694ee8d474",
+   "bytes": 103138,
+   "sha256": "89b029cc11b7ed60cbce242d201cc802528343b86f9fdd90cb63fd2cd5e516c3",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/ajmi.json",
-   "bytes": 101975,
-   "sha256": "70461ef8cd22a6ead5e93b2050aeaf8645d68ffc1d4d4ab84d99a96629436b27",
+   "bytes": 102039,
+   "sha256": "c913a351efea9612685511807a8778f2de69a99745b5665b3d11ac546939a343",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/alijaber.json",
-   "bytes": 101941,
-   "sha256": "0f8c69e7467386b3b95b3912ed2df0a93003f456160640abd38b075189f543b5",
+   "bytes": 102005,
+   "sha256": "67dfcf685d2679fe5bc535cd27ea194c5bc442cbce9520b4e62937af53e83616",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/ayyoub.json",
-   "bytes": 103563,
-   "sha256": "72ebca589dad1fdee9db3601f6714fa33fcf2ad56f807e57e76e6437db262b57",
+   "bytes": 103638,
+   "sha256": "0d006aa1f45792b04fb8a269392f161d2b05e26330e18e36fe415e2a38f3c351",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/basfar.json",
-   "bytes": 96844,
-   "sha256": "4acf0fb7364875579b932ab401adcb41724faf03964815b6e38bcda39f37967c",
+   "bytes": 101930,
+   "sha256": "da7bf596c91965d26d57f535ff1cc9119280539b00833c84057eb2f33dc30d01",
    "delivery": "bundle",
-   "items": 5950,
-   "surahs": 113,
-   "missing_surahs": [
-    2
-   ],
+   "items": 6236,
+   "surahs": 114,
+   "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/basit.json",
-   "bytes": 102918,
-   "sha256": "8c317217e6764b8b6bbf0c22d7f36e746f58a4ae3490100aafae8df7a7a6162a",
+   "bytes": 102992,
+   "sha256": "98b8f7f1fd4f642b483ed4f52b382a05199bc1c2e08ce78f20aef660fe384742",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/dosari.json",
-   "bytes": 101744,
-   "sha256": "3896794d203b0abbedce10c1e1a9870b320a160f5d332e9e805faaabae28170a",
+   "bytes": 101808,
+   "sha256": "621619ccc14fdc5c5aeb36aebfc76287dbdd27cee30532d352baea08d6c9d6cd",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/faresabbad.json",
-   "bytes": 101588,
-   "sha256": "3a745e02f6447753b83b20caa2357f2345be56e006366b9b435ff2856e89f727",
+   "bytes": 101655,
+   "sha256": "b067fd868749b64a04bbd5d9fae814cfbeefd2c29d997ec9882e698ecedbc409",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/ghamdi.json",
-   "bytes": 101850,
-   "sha256": "eb7b122b7132d979ac317a0326c7ab85d95a038ced23f94cd498706f05bc5ed4",
+   "bytes": 101919,
+   "sha256": "54107f481f262a3d5b1fab423574ebcee38afb78ea80f5b3b71a7794cb00d1b1",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/hudhaifi.json",
-   "bytes": 102140,
-   "sha256": "373b8599ac8ac45e01f6d46e36e40ea5a6cb509159d5a24c2487131f57eef960",
+   "bytes": 100927,
+   "sha256": "292d6347a00ca6f1951d673f041de915e15efc7e47ff92183402eafdd66883aa",
    "delivery": "bundle",
-   "items": 6229,
+   "items": 6107,
    "surahs": 113,
    "missing_surahs": [
-    1
+    9
    ],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/husary.json",
-   "bytes": 104934,
-   "sha256": "f0f39007dbc54161e75763ad25236bf5871c394d921daff25925a021782eeaa1",
+   "bytes": 105102,
+   "sha256": "e7e9a2cbb988dde3a0f1afeab99cfabc2d5c3779908a906977323d1b36a5b522",
    "delivery": "bundle",
-   "items": 6229,
-   "surahs": 113,
-   "missing_surahs": [
-    1
-   ],
+   "items": 6236,
+   "surahs": 114,
+   "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/juhany.json",
-   "bytes": 97400,
-   "sha256": "241bfdd6b7121ee788dd69803fae6c9188507f54defdf48e2c2051386e1b4087",
+   "bytes": 100568,
+   "sha256": "02564442eb94a63e87b35692beecc418349afea6d6daaa2c08cb2da5016c44e6",
    "delivery": "bundle",
-   "items": 6060,
-   "surahs": 113,
-   "missing_surahs": [
-    4
-   ],
+   "items": 6236,
+   "surahs": 114,
+   "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/maher.json",
@@ -528,65 +536,65 @@
   },
   {
    "file": "bundle/quran/timing/minshawi.json",
-   "bytes": 100460,
-   "sha256": "59949cc1ba70829693bbc2955b2f603f3890df3047059c1dbbad8dd7888dea48",
+   "bytes": 102761,
+   "sha256": "3792d59aed10931574ba46b8a4ff3046688d6fb0534fad8aa581c38147348a1f",
    "delivery": "bundle",
-   "items": 6107,
-   "surahs": 113,
-   "missing_surahs": [
-    9
-   ],
+   "items": 6236,
+   "surahs": 114,
+   "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/qatami.json",
-   "bytes": 102007,
-   "sha256": "0791e9329dd09c1df99494adc8f053d2dedc26e45c3a8857c5c780ba34be2c0d",
+   "bytes": 102062,
+   "sha256": "8a9a70b8fe8dbefd712daaa8685c8253b4368bda538af6b63ecf76bf70ef6604",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/shuraim.json",
-   "bytes": 95498,
-   "sha256": "ba8acf851a88e0e0989d1c9784babccc1a5fda03c4ecdcac4c89d8fc88b8a644",
+   "bytes": 99777,
+   "sha256": "b7d7c80c845439ce859ef4ab8432e112f980654f1e36b3806a40b62b900d5e18",
    "delivery": "bundle",
-   "items": 5969,
-   "surahs": 110,
+   "items": 6221,
+   "surahs": 113,
    "missing_surahs": [
-    9,
-    12,
-    65,
     91
    ],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/sudais.json",
-   "bytes": 100691,
-   "sha256": "063bda468e19203eecf63a241913b430b93ed38219bf5b95e4107b4cc4cc4f22",
+   "bytes": 100759,
+   "sha256": "4d8a894dd19b89be30d2c730d24ab8f5cf53ca291b40c00e7373dd247c9dd10c",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/timing/tablaway.json",
-   "bytes": 103007,
-   "sha256": "a722f59f603054a68b5a62b32d72cc3235e92f97efbf40b40f41e9c4769baa82",
+   "bytes": 103129,
+   "sha256": "bbe834df247234bbbd1a9c243d8dd9231075a99b139a85acdf01581b8a54561d",
    "delivery": "bundle",
    "items": 6236,
    "surahs": 114,
    "missing_surahs": [],
    "languages": [],
-   "feature_id": "F16"
+   "feature_id": "F16",
+   "content_version": "2.0.1+c20261225"
   },
   {
    "file": "bundle/quran/translations/en.json",
@@ -711,8 +719,8 @@
   },
   {
    "file": "bundle/surah_index.json",
-   "bytes": 34944,
-   "sha256": "92ef5660ba84103ecb9b9decfce50af43534db8eda5a352f22a7a4c0e30be76e",
+   "bytes": 34965,
+   "sha256": "92ff378bc4735546ba40614cc26974a9147a2ee3c8c73c4d66813c4ba7e49795",
    "delivery": "bundle",
    "items": 114,
    "juz": 30,
@@ -728,7 +736,8 @@
     "tr",
     "ur"
    ],
-   "feature_id": "F15"
+   "feature_id": "F15",
+   "content_version": "2.0.1+c20261215"
   },
   {
    "file": "bundle/tasbih_presets.json",
