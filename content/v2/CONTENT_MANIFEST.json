@@ -16,7 +16,7 @@
  "cdn_base_default": "https://www.al-harameen.com/cdn",
  "cdn_path_prefix": "/content/v2/",
  "totals": {
-  "bundle_bytes": 19664353,
+  "bundle_bytes": 19664293,
   "cdn_bytes": 0,
   "bundle_budget_bytes": 20971520
  },
@@ -149,8 +149,8 @@
   },
   {
    "file": "bundle/duas.json",
-   "bytes": 79572,
-   "sha256": "3f4260ba4c6bc7cc2d7e724ac4891dc1b625b9e7c33446299872421ae63da8ed",
+   "bytes": 79574,
+   "sha256": "46e6473831ac0fc0639b6a11779cfc1959ebcfd456e599254be90a6f25896abe",
    "delivery": "bundle",
    "items": 21,
    "languages": [
@@ -166,7 +166,7 @@
     "ur"
    ],
    "feature_id": "F21",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20261230"
   },
   {
    "file": "bundle/hajj_umrah.json",
@@ -226,8 +226,8 @@
   },
   {
    "file": "bundle/hisn_tr/fa.json",
-   "bytes": 123180,
-   "sha256": "c5e3fc53b29ec8e3b8be4c048ef387590e15bba88f31eb6d9724d7a5cecb24ab",
+   "bytes": 123118,
+   "sha256": "845125f64fdb52d5256aa9e836fb6c893f2c7cca3928078c729ecc59f4664ac1",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -235,7 +235,7 @@
     "fa"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20261230"
   },
   {
    "file": "bundle/hisn_tr/fr.json",
