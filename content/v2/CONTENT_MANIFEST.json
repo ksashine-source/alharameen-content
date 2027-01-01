@@ -16,7 +16,7 @@
  "cdn_base_default": "https://www.al-harameen.com/cdn",
  "cdn_path_prefix": "/content/v2/",
  "totals": {
-  "bundle_bytes": 19664293,
+  "bundle_bytes": 19691483,
   "cdn_bytes": 0,
   "bundle_budget_bytes": 20971520
  },
@@ -63,8 +63,8 @@
   },
   {
    "file": "bundle/adhkar.json",
-   "bytes": 222524,
-   "sha256": "d97de3f375713011d20c86e5ef395adfbf8230ec2e4643f2dd368549314e70bf",
+   "bytes": 223707,
+   "sha256": "c346720c58204cc8441c88ea04f1686cb794743936f7bf2a5dbc7dfb26e595c3",
    "delivery": "bundle",
    "items": 88,
    "categories": 6,
@@ -81,7 +81,7 @@
     "ur"
    ],
    "feature_id": "F08",
-   "content_version": "2.0.2+c20261229"
+   "content_version": "2.0.3+c20270101"
   },
   {
    "file": "bundle/asmaa.json",
@@ -149,8 +149,8 @@
   },
   {
    "file": "bundle/duas.json",
-   "bytes": 79574,
-   "sha256": "46e6473831ac0fc0639b6a11779cfc1959ebcfd456e599254be90a6f25896abe",
+   "bytes": 85264,
+   "sha256": "a39c5b08fc9edf42656fec06ad064b4f8d329e3e85ff76e3efc88ebac4938d2e",
    "delivery": "bundle",
    "items": 21,
    "languages": [
@@ -166,7 +166,7 @@
     "ur"
    ],
    "feature_id": "F21",
-   "content_version": "2.0.2+c20261230"
+   "content_version": "2.0.3+c20270101"
   },
   {
    "file": "bundle/hajj_umrah.json",
@@ -192,8 +192,8 @@
   },
   {
    "file": "bundle/hisn.json",
-   "bytes": 274020,
-   "sha256": "193387aded451fd998bcc4a598697874637ceae39272eb5a1fb87521f224123f",
+   "bytes": 274106,
+   "sha256": "68a401786a77f0a2d2b13052bcf7349ed4c0fa6dca080ca4e4c498dc9dcdf323",
    "delivery": "bundle",
    "items": 132,
    "chapters": 26,
@@ -210,24 +210,25 @@
     "ur"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/en.json",
-   "bytes": 75884,
-   "sha256": "ca0a477fcc21f10e6fa5fe0116b9914d334222646185128a5d26832411ad003c",
+   "bytes": 77209,
+   "sha256": "e20be67e60fc9bda1014a0b59721b19add192f41cd181f0501cef3ff3dd9fed1",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
    "languages": [
     "en"
    ],
-   "feature_id": "F09"
+   "feature_id": "F09",
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/fa.json",
-   "bytes": 123118,
-   "sha256": "845125f64fdb52d5256aa9e836fb6c893f2c7cca3928078c729ecc59f4664ac1",
+   "bytes": 130253,
+   "sha256": "87bd70f5d6f8ff4f3d666be0167396eb68ba0e38936f1d7dc6a9829e9a300c2a",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -235,12 +236,12 @@
     "fa"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.2+c20261230"
+   "content_version": "2.0.3+c20270101"
   },
   {
    "file": "bundle/hisn_tr/fr.json",
-   "bytes": 155672,
-   "sha256": "7c306ae858e6e7f9fda00de49a9c3e027c071c09e70c9f1e1dd64438b2f3c466",
+   "bytes": 158141,
+   "sha256": "8d89353521beb24e128a8729619fbf7d1a9d6ed3da6e488b157ca4cd02071033",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -248,12 +249,12 @@
     "fr"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/id.json",
-   "bytes": 70811,
-   "sha256": "989db64cd99ef23f11a5802f57ede4e29d9d44bc95c62a565c72ea6fbf884197",
+   "bytes": 73130,
+   "sha256": "f73ee3e94baf28dbc02dd4c57723091a202a7a106b92992d7ef6ff0f4cfdede5",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -261,12 +262,12 @@
     "id"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.3+c20261229"
+   "content_version": "2.0.4+c20270101"
   },
   {
    "file": "bundle/hisn_tr/ms.json",
-   "bytes": 119766,
-   "sha256": "0ebe558ffb4729aa8748790e4e8750b01e3a1c976b7a5e5306afaecb37940b7d",
+   "bytes": 120662,
+   "sha256": "aaab0584e8ca766bc3e4ae8e7ee3351c8726bcaba68d3c693b6308098692d60e",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -274,24 +275,25 @@
     "ms"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/ru.json",
-   "bytes": 134439,
-   "sha256": "2f959655c427d947d22478f42b16133ae6e5154ec193aa5c1c3941d198f636f8",
+   "bytes": 135760,
+   "sha256": "7ad00ea898aea83ebe4a62184247f41400d1eb2ef50acdd34bce2554f37ce0be",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
    "languages": [
     "ru"
    ],
-   "feature_id": "F09"
+   "feature_id": "F09",
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/so.json",
-   "bytes": 87927,
-   "sha256": "5c6cf260329e7b5392d7f29e1a87496d7b45a643d9fb766a2658749256ae620a",
+   "bytes": 89903,
+   "sha256": "f84e44f48857180bb52d5649ce1c73a8e8490ff0d0dc9ff53d4c6cf49d179cc4",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -299,12 +301,12 @@
     "so"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/tr.json",
-   "bytes": 101955,
-   "sha256": "03c0e826a9dd75ba19e7d2a58e27a9ae277817301d8a6061a0321972000c3617",
+   "bytes": 102913,
+   "sha256": "eeba619177c55722ac91b6013d65f91f1d4c25d81709a2e56bd48ef8b70271d1",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -312,12 +314,12 @@
     "tr"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/hisn_tr/ur.json",
-   "bytes": 172268,
-   "sha256": "6fa6409d94ba7783bdc8dbdb545b8a13a5c0b771ab2fee6c7522da89ca98a43d",
+   "bytes": 174100,
+   "sha256": "828448388eafe56c75d7cfeef249642befdb94c22cc8b2ad6278a5698b38e096",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -325,7 +327,7 @@
     "ur"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.1+c20261229"
+   "content_version": "2.0.2+c20270101"
   },
   {
    "file": "bundle/nawawi.json",
