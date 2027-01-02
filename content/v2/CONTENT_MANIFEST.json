@@ -16,7 +16,7 @@
  "cdn_base_default": "https://www.al-harameen.com/cdn",
  "cdn_path_prefix": "/content/v2/",
  "totals": {
-  "bundle_bytes": 19732816,
+  "bundle_bytes": 19732869,
   "cdn_bytes": 0,
   "bundle_budget_bytes": 20971520
  },
@@ -64,7 +64,7 @@
   {
    "file": "bundle/adhkar.json",
    "bytes": 225290,
-   "sha256": "9b6f65344186291500bcde5630aaad208552e280c760c46347975dc0b75df984",
+   "sha256": "5487173a496e39dcf706d9cf6ed84c105a331a91e977f272c0386a93342d981b",
    "delivery": "bundle",
    "items": 88,
    "categories": 6,
@@ -81,7 +81,7 @@
     "ur"
    ],
    "feature_id": "F08",
-   "content_version": "2.0.5+c20270102"
+   "content_version": "2.0.6+c20270102"
   },
   {
    "file": "bundle/asmaa.json",
@@ -194,8 +194,8 @@
   },
   {
    "file": "bundle/hisn.json",
-   "bytes": 274158,
-   "sha256": "81501241818077ad8f03386c022b99eb4226dbb6655cbade8adb92880b447183",
+   "bytes": 274256,
+   "sha256": "48a2101d9dfd548fbe537bdfde3d8fc38df95ee91c1280894c71cb0824424207",
    "delivery": "bundle",
    "items": 132,
    "chapters": 26,
@@ -212,12 +212,12 @@
     "ur"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.4+c20270102"
+   "content_version": "2.0.5+c20270102"
   },
   {
    "file": "bundle/hisn_tr/en.json",
    "bytes": 77340,
-   "sha256": "0fefbbd39bf929c3c9401855a0f348ae9b0a3fcaf852a19d743056a34920766d",
+   "sha256": "6f1cb0ff005afc8f67e92cc86e44bc2bc4ddf0db7c3d5fd1c6c7893002c534a8",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -225,7 +225,7 @@
     "en"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.3+c20270102"
+   "content_version": "2.0.4+c20270102"
   },
   {
    "file": "bundle/hisn_tr/fa.json",
@@ -255,8 +255,8 @@
   },
   {
    "file": "bundle/hisn_tr/id.json",
-   "bytes": 73253,
-   "sha256": "69dad79438acdf7337ed71c501619c92f509cad4be9939e9ab7d36cd3527e7e7",
+   "bytes": 73208,
+   "sha256": "f2c3550a66c66a95f9872926d2c35658db40e83551b7953e54550f96b9375588",
    "delivery": "bundle",
    "items": 132,
    "missing": 0,
@@ -264,7 +264,7 @@
     "id"
    ],
    "feature_id": "F09",
-   "content_version": "2.0.5+c20270102"
+   "content_version": "2.0.6+c20270102"
   },
   {
    "file": "bundle/hisn_tr/ms.json",
